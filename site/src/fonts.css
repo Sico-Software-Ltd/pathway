@@ -1,0 +1,5 @@
+/* Red Hat Display, Text and Mono, latin subsets, variable weight, served from
+ * this origin (SIL Open Font License: src/lib/fonts/OFL.txt). */
+@font-face { font-family: "Red Hat Display"; font-weight: 300 900; font-display: swap; src: url(./lib/fonts/red-hat-display.woff2) format("woff2"); }
+@font-face { font-family: "Red Hat Text"; font-weight: 300 700; font-display: swap; src: url(./lib/fonts/red-hat-text.woff2) format("woff2"); }
+@font-face { font-family: "Red Hat Mono"; font-weight: 300 700; font-display: swap; src: url(./lib/fonts/red-hat-mono.woff2) format("woff2"); }

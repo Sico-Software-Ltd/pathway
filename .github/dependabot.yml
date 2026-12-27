@@ -1,0 +1,7 @@
+# Monthly, a week behind each release, so a poisoned package has time to be caught.
+version: 2
+updates:
+  - { package-ecosystem: github-actions, directory: /, schedule: { interval: monthly }, cooldown: { default-days: 7 }, groups: { all: { patterns: ["*"] } } }
+  - { package-ecosystem: npm, directory: /site, schedule: { interval: monthly }, cooldown: { default-days: 7 }, groups: { all: { patterns: ["*"] } } }
+  - { package-ecosystem: uv, directory: /starter, schedule: { interval: monthly }, cooldown: { default-days: 7 }, groups: { all: { patterns: ["*"] } } }
+  - { package-ecosystem: pip, directory: /content/tests, schedule: { interval: monthly }, cooldown: { default-days: 7 }, groups: { all: { patterns: ["*"] } } }

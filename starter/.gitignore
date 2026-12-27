@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+.env
+.env.*
+!.env.example
+*.db
+*.db-*
+*.sqlite3
+# .claude/ is deliberately committed: skills and rules must survive a fresh clone.
+.claude/settings.local.json
+

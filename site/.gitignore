@@ -1,0 +1,7 @@
+node_modules/
+.svelte-kit/
+build/
+!src/routes/(app)/build/
+src/lib/generated/
+static/pyodide/
+static/licenses.txt

@@ -1,0 +1,1 @@
+{ "name": "Pathway", "short_name": "Pathway", "start_url": "./practise", "display": "standalone", "background_color": "#0b1f4b", "theme_color": "#0b1f4b", "icons": [{ "src": "favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }] }

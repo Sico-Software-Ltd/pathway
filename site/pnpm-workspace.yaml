@@ -1,0 +1,3 @@
+# Wait 7 days before taking a new release: most poisoned packages are found and pulled within days.
+# (pnpm already refuses to run any package's install script.)
+minimumReleaseAge: 10080

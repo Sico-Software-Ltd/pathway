@@ -1,0 +1,36 @@
+{
+  "name": "pathway",
+  "version": "1.0.0",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "imports": {
+    "#lib/*": "./src/lib/*"
+  },
+  "packageManager": "pnpm@10.28.0",
+  "engines": {
+    "node": ">=22.12"
+  },
+  "scripts": {
+    "prepare-files": "python3 ../content/build.py && node scripts/copy-python.mjs && svelte-kit sync",
+    "dev": "pnpm run prepare-files && vite dev",
+    "build": "pnpm run prepare-files && vite build",
+    "preview": "vite preview",
+    "check": "pnpm run prepare-files && svelte-check --tsconfig ./tsconfig.json --fail-on-warnings",
+    "test": "pnpm run prepare-files && vitest run",
+    "test:browser": "node tests/browser.mjs"
+  },
+  "devDependencies": {
+    "@sveltejs/adapter-static": "4.0.2",
+    "@sveltejs/kit": "3.1.1",
+    "@sveltejs/vite-plugin-svelte": "7.3.1",
+    "@types/node": "26.6.6",
+    "playwright-core": "1.63.0",
+    "pyodide": "0.28.3",
+    "svelte": "5.57.3",
+    "svelte-check": "4.7.8",
+    "typescript": "6.0.3",
+    "vite": "8.3.8",
+    "vitest": "5.1.0"
+  }
+}
